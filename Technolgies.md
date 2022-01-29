@@ -14,6 +14,7 @@
 - Web Api
 - Swagger
 - Dtos
+- Xunit
 
 # Database
 - Postgres
