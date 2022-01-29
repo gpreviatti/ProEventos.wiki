@@ -1,11 +1,11 @@
+# Local
+
 Dependencies to run project locally
 
 - Docker
 - Docker compose
 - .Net 5.0^
 - Angular Cli
-
-# Local
 
 In project root folder run following commands
 
